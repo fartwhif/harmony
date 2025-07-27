@@ -9,4 +9,8 @@
 		<Platforms>AnyCPU;x86</Platforms>
 	</PropertyGroup>
 
+	<ItemGroup>
+	  <ProjectReference Include="..\harmonyinterop\harmonyinterop.csproj" />
+	</ItemGroup>
+
 </Project>
