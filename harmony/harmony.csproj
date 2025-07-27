@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Library</OutputType>
+		<Nullable>enable</Nullable>
+		<TargetFramework>net48</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<LangVersion>10.0</LangVersion>
+		<Platforms>AnyCPU;x64;x86</Platforms>
+		<PlatformTarget>x86</PlatformTarget>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.NET.Build.Containers" Version="9.0.303" />
+		<PackageReference Include="System.Text.Json" Version="9.0.7" />
+		<PackageReference Include="UtilityBelt.Service" Version="3.0.8" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Reference Include="Decal.Adapter, Version=2.9.5.0, Culture=neutral, PublicKeyToken=bd1c8ce002ce221e, processorArchitecture=MSIL">
+			<SpecificVersion>False</SpecificVersion>
+			<HintPath>C:\Program Files (x86)\Decal 3.0\Decal.Adapter.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<Reference Include="Decal.Interop.Core">
+			<HintPath>C:\Program Files (x86)\Decal 3.0\.NET 4.0 PIA\Decal.Interop.Core.DLL</HintPath>
+		</Reference>
+		<Reference Include="Decal.Interop.Inject, Version=2.9.5.0, Culture=neutral, PublicKeyToken=481f17d392f1fb65, processorArchitecture=MSIL">
+			<SpecificVersion>False</SpecificVersion>
+			<HintPath>C:\Program Files (x86)\Decal 3.0\.NET 4.0 PIA\Decal.Interop.Inject.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+
+</Project>
