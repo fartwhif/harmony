@@ -15,11 +15,11 @@ namespace Harmony
             while (true)
             {
                 Thread.Sleep(1000);
-                lock (InteropGlobals.QueueLocker)
+                lock (HarmonyInteropGlobal.QueueLocker)
                 {
-                    while (InteropGlobals.Queue.Count > 0)
+                    while (HarmonyInteropGlobal.Queue.Count > 0)
                     {
-                        AppMessage msg = InteropGlobals.Queue.Dequeue();
+                        AppMessage msg = HarmonyInteropGlobal.Queue.Dequeue();
                         if (msg.DelinquencyTime < 10)
                         {
                             msg.DelinquencyTime = 10;

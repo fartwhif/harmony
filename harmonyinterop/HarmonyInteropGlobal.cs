@@ -2,10 +2,10 @@
 
 namespace Harmony.Interop
 {
-    public sealed class InteropGlobals
+    public sealed class HarmonyInteropGlobal
     {
-        private InteropGlobals() { }
-        public static InteropGlobals Instance => Nested.instance;
+        private HarmonyInteropGlobal() { }
+        public static HarmonyInteropGlobal Instance => Nested.instance;
         public static Queue<AppMessage> Queue { get => Nested.instance.queue; set => Nested.instance.queue = value; }
         public static object QueueLocker => Nested.instance.queueLocker;
         private Queue<AppMessage> queue = new Queue<AppMessage>();
@@ -17,7 +17,7 @@ namespace Harmony.Interop
             static Nested()
             {
             }
-            internal static readonly InteropGlobals instance = new InteropGlobals();
+            internal static readonly HarmonyInteropGlobal instance = new HarmonyInteropGlobal();
         }
     }
 }

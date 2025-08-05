@@ -40,9 +40,9 @@ namespace Harmony.Interop
         }
         private byte[] Server_OnExecute(IRpcClientInfo client, byte[] input)
         {
-            lock (InteropGlobals.QueueLocker)
+            lock (HarmonyInteropGlobal.QueueLocker)
             {
-                InteropGlobals.Queue.Enqueue(AppMessage.FromBytes(input));
+                HarmonyInteropGlobal.Queue.Enqueue(AppMessage.FromBytes(input));
             }
             return new AppMessage() { PoolSize = PoolSize }.ToBytes();
         }

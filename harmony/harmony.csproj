@@ -8,12 +8,17 @@
 		<LangVersion>10.0</LangVersion>
 		<Platforms>AnyCPU;x64;x86</Platforms>
 		<PlatformTarget>x86</PlatformTarget>
+		<AllowUnsafeBlocks>True</AllowUnsafeBlocks>
 	</PropertyGroup>
 
 	<ItemGroup>
 		<PackageReference Include="Microsoft.NET.Build.Containers" Version="9.0.303" />
 		<PackageReference Include="System.Text.Json" Version="9.0.7" />
 		<PackageReference Include="UtilityBelt.Service" Version="3.0.8" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\harmonyinterop\harmonyinterop.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -29,6 +34,7 @@
 			<SpecificVersion>False</SpecificVersion>
 			<HintPath>C:\Program Files (x86)\Decal 3.0\.NET 4.0 PIA\Decal.Interop.Inject.dll</HintPath>
 		</Reference>
+		<Reference Include="System.Windows.Forms" />
 	</ItemGroup>
 
 </Project>
